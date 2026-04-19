@@ -1,0 +1,56 @@
+/* Light Mode (Default) */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222;
+  --nav-bg: #f8f9fa;
+}
+
+/* Base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+/* Navbar */
+nav {
+  background-color: var(--nav-bg);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Icon */
+.icon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Icons */
+.sun {
+  display: none;
+}
+
+/* Dark Mode */
+body:has(#toggle-btn:checked) {
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --nav-bg: #1e1e1e;
+}
+
+/* Switch icons */
+body:has(#toggle-btn:checked) .moon {
+  display: none;
+}
+
+body:has(#toggle-btn:checked) .sun {
+  display: inline-block;
+}
+
+/* Content */
+.content {
+  padding: 60px 30px;
+}
